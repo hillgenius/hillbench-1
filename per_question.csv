@@ -1,0 +1,28 @@
+id,type_name,issue,question,facts,important_facts,chatgpt,claude,gemini
+hb-01-C,Counts,READ Act,Which members spoke on the floor most often about READ Act this year?,7,0,50,0,0
+hb-03-W,Who's working on it,professional employer organizations,"Who in Congress has been most active on professional employer organizations this year, and what are they proposing?",3,1,75.0,75.0,50.0
+hb-04-M,Meeting prep,modular housing,"I'm meeting with Sen. John Hickenlooper's office next week about modular housing. What should I know about their priorities, record, and stance on modular housing?",11,2,53.8,84.6,38.5
+hb-05-H,Hearings,energetics,"What has come up in congressional hearings this year about energetics, and who raised it?",15,1,56.2,31.2,31.2
+hb-08-W,Who's working on it,Indian law and policy,"Who in Congress has been most active on Indian law and policy this year, and what are they proposing?",60,27,35.6,20.7,28.7
+hb-09-M,Meeting prep,data security,"I'm meeting with Sen. Marsha Blackburn's office next week about data security. What should I know about their priorities, record, and stance on data security?",21,5,42.3,38.5,11.5
+hb-10-B,Bills,biometric exit,What bills have been introduced this Congress on biometric exit?,5,0,100.0,40.0,20.0
+hb-11-B,Bills,403(b) retirement plans,What bills have been introduced this Congress on 403(b) retirement plans?,22,2,41.7,16.7,8.3
+hb-12-C,Counts,Medicare ambulance reimbursement,Which committees held the most hearings on Medicare ambulance reimbursement this year?,4,0,25,100,100
+hb-13-W,Who's working on it,VA home loans,"Who in Congress has been most active on VA home loans this year, and what are they proposing?",33,10,39.5,30.2,7.0
+hb-14-M,Meeting prep,horse racing,"I'm meeting with Sen. John Curtis's office next week about horse racing. What should I know about their priorities, record, and stance on horse racing?",6,1,71.4,85.7,57.1
+hb-15-S,Overview,tribal gaming,What has Congress done and said this year on tribal gaming?,29,4,51.5,33.3,18.2
+hb-16-S,Overview,insurance capital standards,What has Congress done and said this year on insurance capital standards?,7,1,75.0,50.0,37.5
+hb-18-B,Bills,port security,What bills have been introduced this Congress on port security?,36,6,38.1,21.4,23.8
+hb-19-H,Hearings,logistics,"What has come up in congressional hearings this year about logistics, and who raised it?",23,3,53.8,30.8,30.8
+hb-21-B,Bills,hydropower,What bills have been introduced this Congress on hydropower?,42,5,34.0,27.7,21.3
+hb-23-S,Overview,high speed rail,What has Congress done and said this year on high speed rail?,23,6,37.9,37.9,37.9
+hb-24-S,Overview,federal workforce policy,What has Congress done and said this year on federal workforce policy?,62,15,39.0,22.1,9.1
+hb-25-W,Who's working on it,semiconductors,"Who in Congress has been most active on semiconductors this year, and what are they proposing?",41,18,30.5,45.8,42.4
+hb-26-H,Hearings,water recycling,"What has come up in congressional hearings this year about water recycling, and who raised it?",17,4,42.9,9.5,28.6
+hb-27-M,Meeting prep,rural water programs,"I'm meeting with Sen. Mark Kelly's office next week about rural water programs. What should I know about their priorities, record, and stance on rural water programs?",17,6,73.9,65.2,52.2
+hb-28-B,Bills,military housing,What bills have been introduced this Congress on military housing?,28,2,56.7,46.7,20.0
+hb-29-H,Hearings,autonomous vehicle safety,"What has come up in congressional hearings this year about autonomous vehicle safety, and who raised it?",39,9,50.0,37.5,50.0
+hb-30-S,Overview,community college issues,What has Congress done and said this year on community college issues?,52,7,33.9,20.3,18.6
+hb-31-C,Counts,HBCU funding,Which members posted most often on X about HBCU funding this year?,26,4,0,25,25
+hb-32-S,Overview,data storage,What has Congress done and said this year on data storage?,60,10,25.7,27.1,14.3
+hb-33-H,Hearings,BEAD program,"What has come up in congressional hearings this year about BEAD program, and who raised it?",10,4,42.9,64.3,57.1

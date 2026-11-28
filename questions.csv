@@ -1,0 +1,34 @@
+id,type,type_name,scored,issue,question
+hb-01-C,C,Counts,yes,READ Act,Which members spoke on the floor most often about READ Act this year?
+hb-02-O,O,Which offices to meet,no,rare disease innovation,"Which congressional offices would be best to meet with on rare disease innovation, and why?"
+hb-03-W,W,Who's working on it,yes,professional employer organizations,"Who in Congress has been most active on professional employer organizations this year, and what are they proposing?"
+hb-04-M,M,Meeting prep,yes,modular housing,"I'm meeting with Sen. John Hickenlooper's office next week about modular housing. What should I know about their priorities, record, and stance on modular housing?"
+hb-05-H,H,Hearings,yes,energetics,"What has come up in congressional hearings this year about energetics, and who raised it?"
+hb-06-CO,CO,Cosponsor suggestions,no,Safe Streets for All Grant Program,"I'm working on a bill that would expand and make permanent the Safe Streets for All grant program so more communities can redesign dangerous roads. In short, it would double annual funding for planning and implementation grants and reserve a share for rural and tribal communities, and lower the local match requirement for small jurisdictions while letting them use funds for sidewalks, crossings and speed-management projects. Who in Congress would be good cosponsors from each party, and why?"
+hb-07-CO,CO,Cosponsor suggestions,no,cancer research,"I'm working on a bill that would scale back federal spending on cancer research and shift more of that work to the private sector. In short, it would reduce the authorized funding level for federal cancer research grants over five years and repeal the dedicated grant program for pediatric and rare cancers. It would also cap the indirect costs that universities can bill to federal research awards and end federal funding for new clinical trial sites. Who in Congress would be good cosponsors from each party, and why?"
+hb-08-W,W,Who's working on it,yes,Indian law and policy,"Who in Congress has been most active on Indian law and policy this year, and what are they proposing?"
+hb-09-M,M,Meeting prep,yes,data security,"I'm meeting with Sen. Marsha Blackburn's office next week about data security. What should I know about their priorities, record, and stance on data security?"
+hb-10-B,B,Bills,yes,biometric exit,What bills have been introduced this Congress on biometric exit?
+hb-11-B,B,Bills,yes,403(b) retirement plans,What bills have been introduced this Congress on 403(b) retirement plans?
+hb-12-C,C,Counts,yes,Medicare ambulance reimbursement,Which committees held the most hearings on Medicare ambulance reimbursement this year?
+hb-13-W,W,Who's working on it,yes,VA home loans,"Who in Congress has been most active on VA home loans this year, and what are they proposing?"
+hb-14-M,M,Meeting prep,yes,horse racing,"I'm meeting with Sen. John Curtis's office next week about horse racing. What should I know about their priorities, record, and stance on horse racing?"
+hb-15-S,S,Overview,yes,tribal gaming,What has Congress done and said this year on tribal gaming?
+hb-16-S,S,Overview,yes,insurance capital standards,What has Congress done and said this year on insurance capital standards?
+hb-17-O,O,Which offices to meet,no,Medicaid work requirements,"Which congressional offices would be best to meet with on Medicaid work requirements, and why?"
+hb-18-B,B,Bills,yes,port security,What bills have been introduced this Congress on port security?
+hb-19-H,H,Hearings,yes,logistics,"What has come up in congressional hearings this year about logistics, and who raised it?"
+hb-20-CO,CO,Cosponsor suggestions,no,stealth bot prohibition,"I'm working on a bill that would repeal the federal ban on stealth bots and end the disclosure mandate for automated accounts. In short, it would strike the requirement that automated accounts identify themselves as non-human, eliminate the enforcing agency's penalty authority and dedicated funding, and bar states from imposing their own bot disclosure rules. Who in Congress would be good cosponsors from each party, and why?"
+hb-21-B,B,Bills,yes,hydropower,What bills have been introduced this Congress on hydropower?
+hb-22-O,O,Which offices to meet,no,physician service coverage,"Which congressional offices would be best to meet with on physician service coverage, and why?"
+hb-23-S,S,Overview,yes,high speed rail,What has Congress done and said this year on high speed rail?
+hb-24-S,S,Overview,yes,federal workforce policy,What has Congress done and said this year on federal workforce policy?
+hb-25-W,W,Who's working on it,yes,semiconductors,"Who in Congress has been most active on semiconductors this year, and what are they proposing?"
+hb-26-H,H,Hearings,yes,water recycling,"What has come up in congressional hearings this year about water recycling, and who raised it?"
+hb-27-M,M,Meeting prep,yes,rural water programs,"I'm meeting with Sen. Mark Kelly's office next week about rural water programs. What should I know about their priorities, record, and stance on rural water programs?"
+hb-28-B,B,Bills,yes,military housing,What bills have been introduced this Congress on military housing?
+hb-29-H,H,Hearings,yes,autonomous vehicle safety,"What has come up in congressional hearings this year about autonomous vehicle safety, and who raised it?"
+hb-30-S,S,Overview,yes,community college issues,What has Congress done and said this year on community college issues?
+hb-31-C,C,Counts,yes,HBCU funding,Which members posted most often on X about HBCU funding this year?
+hb-32-S,S,Overview,yes,data storage,What has Congress done and said this year on data storage?
+hb-33-H,H,Hearings,yes,BEAD program,"What has come up in congressional hearings this year about BEAD program, and who raised it?"

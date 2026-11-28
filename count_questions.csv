@@ -1,0 +1,19 @@
+question_id,grader,tool,named_the_right_leaders,points
+hb-01-C,grader 1 (Claude),chatgpt,partly,50
+hb-01-C,grader 1 (Claude),claude,no,0
+hb-01-C,grader 1 (Claude),gemini,no,0
+hb-01-C,grader 2 (GPT),chatgpt,partly,50
+hb-01-C,grader 2 (GPT),claude,no,0
+hb-01-C,grader 2 (GPT),gemini,no,0
+hb-12-C,grader 1 (Claude),chatgpt,partly,50
+hb-12-C,grader 1 (Claude),claude,yes,100
+hb-12-C,grader 1 (Claude),gemini,yes,100
+hb-12-C,grader 2 (GPT),chatgpt,no,0
+hb-12-C,grader 2 (GPT),claude,yes,100
+hb-12-C,grader 2 (GPT),gemini,yes,100
+hb-31-C,grader 1 (Claude),chatgpt,no,0
+hb-31-C,grader 1 (Claude),claude,partly,50
+hb-31-C,grader 1 (Claude),gemini,partly,50
+hb-31-C,grader 2 (GPT),chatgpt,no,0
+hb-31-C,grader 2 (GPT),claude,no,0
+hb-31-C,grader 2 (GPT),gemini,no,0

@@ -1,0 +1,184 @@
+{
+ "edition": "HillBench 1",
+ "questions_scored": 27,
+ "overall": {
+  "chatgpt": 47.3,
+  "claude": 40.3,
+  "gemini": 31.1
+ },
+ "by_type": {
+  "Bills": {
+   "questions": 5,
+   "chatgpt": 54.1,
+   "claude": 30.5,
+   "gemini": 18.7
+  },
+  "Counts": {
+   "questions": 3,
+   "chatgpt": 25,
+   "claude": 41.7,
+   "gemini": 41.7
+  },
+  "Hearings": {
+   "questions": 5,
+   "chatgpt": 49.2,
+   "claude": 34.7,
+   "gemini": 39.5
+  },
+  "Meeting prep": {
+   "questions": 4,
+   "chatgpt": 60.4,
+   "claude": 68.5,
+   "gemini": 39.8
+  },
+  "Overview": {
+   "questions": 6,
+   "chatgpt": 43.8,
+   "claude": 31.8,
+   "gemini": 22.6
+  },
+  "Who's working on it": {
+   "questions": 4,
+   "chatgpt": 45.2,
+   "claude": 42.9,
+   "gemini": 32.0
+  }
+ },
+ "per_question": {
+  "hb-01-C": {
+   "chatgpt": 50,
+   "claude": 0,
+   "gemini": 0
+  },
+  "hb-03-W": {
+   "chatgpt": 75.0,
+   "claude": 75.0,
+   "gemini": 50.0
+  },
+  "hb-04-M": {
+   "chatgpt": 53.8,
+   "claude": 84.6,
+   "gemini": 38.5
+  },
+  "hb-05-H": {
+   "chatgpt": 56.2,
+   "claude": 31.2,
+   "gemini": 31.2
+  },
+  "hb-08-W": {
+   "chatgpt": 35.6,
+   "claude": 20.7,
+   "gemini": 28.7
+  },
+  "hb-09-M": {
+   "chatgpt": 42.3,
+   "claude": 38.5,
+   "gemini": 11.5
+  },
+  "hb-10-B": {
+   "chatgpt": 100.0,
+   "claude": 40.0,
+   "gemini": 20.0
+  },
+  "hb-11-B": {
+   "chatgpt": 41.7,
+   "claude": 16.7,
+   "gemini": 8.3
+  },
+  "hb-12-C": {
+   "chatgpt": 25,
+   "claude": 100,
+   "gemini": 100
+  },
+  "hb-13-W": {
+   "chatgpt": 39.5,
+   "claude": 30.2,
+   "gemini": 7.0
+  },
+  "hb-14-M": {
+   "chatgpt": 71.4,
+   "claude": 85.7,
+   "gemini": 57.1
+  },
+  "hb-15-S": {
+   "chatgpt": 51.5,
+   "claude": 33.3,
+   "gemini": 18.2
+  },
+  "hb-16-S": {
+   "chatgpt": 75.0,
+   "claude": 50.0,
+   "gemini": 37.5
+  },
+  "hb-18-B": {
+   "chatgpt": 38.1,
+   "claude": 21.4,
+   "gemini": 23.8
+  },
+  "hb-19-H": {
+   "chatgpt": 53.8,
+   "claude": 30.8,
+   "gemini": 30.8
+  },
+  "hb-21-B": {
+   "chatgpt": 34.0,
+   "claude": 27.7,
+   "gemini": 21.3
+  },
+  "hb-23-S": {
+   "chatgpt": 37.9,
+   "claude": 37.9,
+   "gemini": 37.9
+  },
+  "hb-24-S": {
+   "chatgpt": 39.0,
+   "claude": 22.1,
+   "gemini": 9.1
+  },
+  "hb-25-W": {
+   "chatgpt": 30.5,
+   "claude": 45.8,
+   "gemini": 42.4
+  },
+  "hb-26-H": {
+   "chatgpt": 42.9,
+   "claude": 9.5,
+   "gemini": 28.6
+  },
+  "hb-27-M": {
+   "chatgpt": 73.9,
+   "claude": 65.2,
+   "gemini": 52.2
+  },
+  "hb-28-B": {
+   "chatgpt": 56.7,
+   "claude": 46.7,
+   "gemini": 20.0
+  },
+  "hb-29-H": {
+   "chatgpt": 50.0,
+   "claude": 37.5,
+   "gemini": 50.0
+  },
+  "hb-30-S": {
+   "chatgpt": 33.9,
+   "claude": 20.3,
+   "gemini": 18.6
+  },
+  "hb-31-C": {
+   "chatgpt": 0,
+   "claude": 25,
+   "gemini": 25
+  },
+  "hb-32-S": {
+   "chatgpt": 25.7,
+   "claude": 27.1,
+   "gemini": 14.3
+  },
+  "hb-33-H": {
+   "chatgpt": 42.9,
+   "claude": 64.3,
+   "gemini": 57.1
+  }
+ }
+}

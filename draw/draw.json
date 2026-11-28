@@ -1,0 +1,2107 @@
+{
+ "beacon_outputValue": "132458A5DC28B71242FA60F13599916674F77371943743A9231AD70C5FBF145D1162D94AAA9C056291038C7E123729D679C43556A54CBC2A571FA5E4C5CB5EEB",
+ "population_lines": 141639,
+ "unique_texts": 63391,
+ "draws_made": 146,
+ "tally": {
+  "broad": 45,
+  "under3": 35,
+  "tuned": 17,
+  "accepted": 45,
+  "no_issue": 2,
+  "repeat": 2
+ },
+ "questions": [
+  {
+   "slot": 1,
+   "type": "C",
+   "issue": "READ Act",
+   "clients": 4,
+   "filings": 8,
+   "drawn_phrase": "read act",
+   "example_phrases": [
+    "READ Act"
+   ],
+   "general_issue_codes": [
+    "EDU",
+    "HCR"
+   ],
+   "draw_n": 12,
+   "counts_kind": "floor_speeches"
+  },
+  {
+   "slot": 2,
+   "type": "O",
+   "issue": "rare disease innovation",
+   "clients": 5,
+   "filings": 11,
+   "drawn_phrase": "rare disease treatment innovation",
+   "example_phrases": [
+    "rare disease innovation",
+    "rare disease drug innovation",
+    "rare disease innovations",
+    "rare disease treatment innovation"
+   ],
+   "general_issue_codes": [
+    "HCR",
+    "PHA"
+   ],
+   "draw_n": 15
+  },
+  {
+   "slot": 3,
+   "type": "W",
+   "issue": "professional employer organizations",
+   "clients": 9,
+   "filings": 24,
+   "drawn_phrase": "professional employer organizations",
+   "example_phrases": [
+    "professional employer organizations"
+   ],
+   "general_issue_codes": [
+    "TAX",
+    "LBR",
+    "RET"
+   ],
+   "draw_n": 16
+  },
+  {
+   "slot": 4,
+   "type": "M",
+   "issue": "modular housing",
+   "clients": 4,
+   "filings": 14,
+   "drawn_phrase": "modular housing",
+   "example_phrases": [
+    "modular housing",
+    "modular housing reform"
+   ],
+   "general_issue_codes": [
+    "HOU",
+    "DIS"
+   ],
+   "draw_n": 17
+  },
+  {
+   "slot": 5,
+   "type": "H",
+   "issue": "hemp cultivation",
+   "clients": 6,
+   "filings": 17,
+   "drawn_phrase": "hemp farming",
+   "example_phrases": [
+    "hemp cultivation",
+    "hemp cultivation regulation",
+    "hemp farming",
+    "hemp planting"
+   ],
+   "general_issue_codes": [
+    "AGR",
+    "MAN"
+   ],
+   "draw_n": 18
+  },
+  {
+   "slot": 6,
+   "type": "CO",
+   "issue": "Safe Streets for All Grant Program",
+   "clients": 54,
+   "filings": 128,
+   "drawn_phrase": "safe streets for all grant",
+   "example_phrases": [
+    "Safe Streets for All Grant Program",
+    "Safe Streets and Roads for All grants",
+    "Safe Streets and Roads for All grant funding",
+    "Safe Streets for All grant",
+    "Safe Streets and Roads for All grant program"
+   ],
+   "general_issue_codes": [
+    "TRA",
+    "BUD",
+    "URB"
+   ],
+   "draw_n": 20,
+   "co_direction": "A"
+  },
+  {
+   "slot": 7,
+   "type": "CO",
+   "issue": "cancer research",
+   "clients": 26,
+   "filings": 109,
+   "drawn_phrase": "cancer research",
+   "example_phrases": [
+    "cancer research",
+    "oncology",
+    "cancer research funding",
+    "cancer",
+    "cancer program funding"
+   ],
+   "general_issue_codes": [
+    "HCR",
+    "BUD",
+    "MED"
+   ],
+   "draw_n": 21,
+   "co_direction": "B"
+  },
+  {
+   "slot": 8,
+   "type": "W",
+   "issue": "Indian law and policy",
+   "clients": 3,
+   "filings": 9,
+   "drawn_phrase": "indian policies",
+   "example_phrases": [
+    "Indian law and policy",
+    "Indian policies"
+   ],
+   "general_issue_codes": [
+    "IND",
+    "GAM"
+   ],
+   "draw_n": 22
+  },
+  {
+   "slot": 9,
+   "type": "M",
+   "issue": "data security",
+   "clients": 96,
+   "filings": 404,
+   "drawn_phrase": "data security",
+   "example_phrases": [
+    "data security",
+    "information security",
+    "data integrity and security",
+    "data security legislation",
+    "information assurance"
+   ],
+   "general_issue_codes": [
+    "CSP",
+    "CPI",
+    "FIN"
+   ],
+   "draw_n": 23
+  },
+  {
+   "slot": 10,
+   "type": "B",
+   "issue": "biometric exit",
+   "clients": 3,
+   "filings": 9,
+   "drawn_phrase": "biometric exit",
+   "example_phrases": [
+    "biometric exit",
+    "Biometric Exit program"
+   ],
+   "general_issue_codes": [
+    "HOM",
+    "IMM"
+   ],
+   "draw_n": 25
+  },
+  {
+   "slot": 11,
+   "type": "B",
+   "issue": "403(b) retirement plans",
+   "clients": 4,
+   "filings": 20,
+   "drawn_phrase": "403(b) retirement plans",
+   "example_phrases": [
+    "403(b) retirement plans"
+   ],
+   "general_issue_codes": [
+    "FIN",
+    "RET",
+    "TAX"
+   ],
+   "draw_n": 29
+  },
+  {
+   "slot": 12,
+   "type": "C",
+   "issue": "Medicare ambulance reimbursement",
+   "clients": 7,
+   "filings": 22,
+   "drawn_phrase": "medicare ambulance reimbursement",
+   "example_phrases": [
+    "Medicare ambulance reimbursement",
+    "ground ambulance Medicare reimbursement",
+    "Medicare ambulance payments",
+    "Medicare ambulance transport reimbursement"
+   ],
+   "general_issue_codes": [
+    "MMM",
+    "HCR",
+    "BUD"
+   ],
+   "draw_n": 33,
+   "counts_kind": "committee_hearings"
+  },
+  {
+   "slot": 13,
+   "type": "W",
+   "issue": "Medicare prior authorization reform",
+   "clients": 14,
+   "filings": 87,
+   "drawn_phrase": "medicare prior authorization reform",
+   "example_phrases": [
+    "Medicare prior authorization reform",
+    "Medicare prior authorization",
+    "Medicare prior authorization protections",
+    "Medicare Part D prior authorization",
+    "prior authorization for seniors"
+   ],
+   "general_issue_codes": [
+    "MMM",
+    "HCR",
+    "VET"
+   ],
+   "draw_n": 35
+  },
+  {
+   "slot": 14,
+   "type": "M",
+   "issue": "horse racing",
+   "clients": 3,
+   "filings": 9,
+   "drawn_phrase": "horse racing",
+   "example_phrases": [
+    "horse racing",
+    "horseracing"
+   ],
+   "general_issue_codes": [
+    "GAM",
+    "ANI"
+   ],
+   "draw_n": 46
+  },
+  {
+   "slot": 15,
+   "type": "S",
+   "issue": "tribal gaming",
+   "clients": 45,
+   "filings": 131,
+   "drawn_phrase": "indian gaming",
+   "example_phrases": [
+    "tribal gaming",
+    "Indian gaming",
+    "tribal gaming regulation",
+    "Indian gaming regulation",
+    "Indian gaming policy"
+   ],
+   "general_issue_codes": [
+    "IND",
+    "GAM",
+    "NAT"
+   ],
+   "draw_n": 47
+  },
+  {
+   "slot": 16,
+   "type": "S",
+   "issue": "insurance capital standards",
+   "clients": 5,
+   "filings": 21,
+   "drawn_phrase": "insurance capital standards",
+   "example_phrases": [
+    "insurance capital standards",
+    "Insurance Capital Standard"
+   ],
+   "general_issue_codes": [
+    "INS",
+    "FIN"
+   ],
+   "draw_n": 48
+  },
+  {
+   "slot": 17,
+   "type": "O",
+   "issue": "Medicaid work requirements",
+   "clients": 19,
+   "filings": 132,
+   "drawn_phrase": "medicaid work requirements",
+   "example_phrases": [
+    "Medicaid work requirements",
+    "Medicaid community engagement requirements",
+    "community engagement requirement",
+    "community engagement requirements",
+    "Medicaid work reporting requirements"
+   ],
+   "general_issue_codes": [
+    "MMM",
+    "HCR",
+    "BUD"
+   ],
+   "draw_n": 50
+  },
+  {
+   "slot": 18,
+   "type": "B",
+   "issue": "port security",
+   "clients": 10,
+   "filings": 44,
+   "drawn_phrase": "port security",
+   "example_phrases": [
+    "port security",
+    "port cybersecurity",
+    "port cybersecurity regulation",
+    "seaport security"
+   ],
+   "general_issue_codes": [
+    "MAR",
+    "HOM",
+    "BUD"
+   ],
+   "draw_n": 51
+  },
+  {
+   "slot": 19,
+   "type": "H",
+   "issue": "logistics",
+   "clients": 18,
+   "filings": 48,
+   "drawn_phrase": "logistics",
+   "example_phrases": [
+    "logistics",
+    "transportation logistics",
+    "logistics analysis",
+    "logistics and supply analysis",
+    "logistics support"
+   ],
+   "general_issue_codes": [
+    "DEF",
+    "TRD",
+    "TRA"
+   ],
+   "draw_n": 57
+  },
+  {
+   "slot": 20,
+   "type": "CO",
+   "issue": "stealth bot prohibition",
+   "clients": 3,
+   "filings": 4,
+   "drawn_phrase": "stealth bot prohibition",
+   "example_phrases": [
+    "stealth bot prohibition"
+   ],
+   "general_issue_codes": [
+    "CPT",
+    "COM",
+    "CPI"
+   ],
+   "draw_n": 65,
+   "co_direction": "B"
+  },
+  {
+   "slot": 21,
+   "type": "B",
+   "issue": "hydropower",
+   "clients": 28,
+   "filings": 93,
+   "drawn_phrase": "hydropower",
+   "example_phrases": [
+    "hydropower",
+    "federal hydropower program",
+    "hydropower policy",
+    "federal hydropower",
+    "hydroelectric power"
+   ],
+   "general_issue_codes": [
+    "ENG",
+    "NAT",
+    "UTI"
+   ],
+   "draw_n": 66
+  },
+  {
+   "slot": 22,
+   "type": "O",
+   "issue": "orphan drugs",
+   "clients": 37,
+   "filings": 118,
+   "drawn_phrase": "orphan drugs",
+   "example_phrases": [
+    "orphan drugs",
+    "Orphan Drug Act",
+    "rare disease drugs",
+    "orphan drug incentives",
+    "orphan drug policy"
+   ],
+   "general_issue_codes": [
+    "HCR",
+    "PHA",
+    "MMM"
+   ],
+   "draw_n": 71
+  },
+  {
+   "slot": 23,
+   "type": "S",
+   "issue": "high speed rail",
+   "clients": 5,
+   "filings": 24,
+   "drawn_phrase": "high speed rail",
+   "example_phrases": [
+    "high speed rail",
+    "high-speed rail"
+   ],
+   "general_issue_codes": [
+    "RRR",
+    "TRA",
+    "ART"
+   ],
+   "draw_n": 73
+  },
+  {
+   "slot": 24,
+   "type": "S",
+   "issue": "federal workforce policy",
+   "clients": 5,
+   "filings": 17,
+   "drawn_phrase": "federal workforce issues",
+   "example_phrases": [
+    "federal workforce issues",
+    "federal workforce",
+    "federal workforce employment",
+    "federal workforce policy",
+    "federal workforce reform"
+   ],
+   "general_issue_codes": [
+    "LBR",
+    "RET",
+    "AVI"
+   ],
+   "draw_n": 76
+  },
+  {
+   "slot": 25,
+   "type": "W",
+   "issue": "semiconductors",
+   "clients": 64,
+   "filings": 191,
+   "drawn_phrase": "semiconductor industry",
+   "example_phrases": [
+    "semiconductor industry",
+    "semiconductors",
+    "semiconductor policy",
+    "microelectronics",
+    "microelectronics design and fabrication"
+   ],
+   "general_issue_codes": [
+    "SCI",
+    "DEF",
+    "TRD"
+   ],
+   "draw_n": 80
+  },
+  {
+   "slot": 26,
+   "type": "H",
+   "issue": "water recycling",
+   "clients": 33,
+   "filings": 113,
+   "drawn_phrase": "water recycling and reuse",
+   "example_phrases": [
+    "water recycling",
+    "water reuse",
+    "Title XVI Water Reclamation and Reuse Program",
+    "water recycling funding",
+    "Title XVI water reclamation and reuse"
+   ],
+   "general_issue_codes": [
+    "ENV",
+    "BUD",
+    "NAT"
+   ],
+   "draw_n": 83
+  },
+  {
+   "slot": 27,
+   "type": "M",
+   "issue": "rural water programs",
+   "clients": 4,
+   "filings": 14,
+   "drawn_phrase": "rural water",
+   "example_phrases": [
+    "rural water programs",
+    "rural water",
+    "rural water access",
+    "rural water issues",
+    "rural water system programs"
+   ],
+   "general_issue_codes": [
+    "CAW",
+    "TRA",
+    "HCR"
+   ],
+   "draw_n": 85
+  },
+  {
+   "slot": 28,
+   "type": "B",
+   "issue": "military housing",
+   "clients": 16,
+   "filings": 48,
+   "drawn_phrase": "military housing",
+   "example_phrases": [
+    "military housing",
+    "military family housing",
+    "defense housing",
+    "housing for military personnel",
+    "military housing conditions"
+   ],
+   "general_issue_codes": [
+    "DEF",
+    "HOU",
+    "CAW"
+   ],
+   "draw_n": 94
+  },
+  {
+   "slot": 29,
+   "type": "H",
+   "issue": "autonomous vehicle safety",
+   "clients": 5,
+   "filings": 18,
+   "drawn_phrase": "autonomous vehicle safety",
+   "example_phrases": [
+    "autonomous vehicle safety",
+    "autonomous system safety"
+   ],
+   "general_issue_codes": [
+    "TRA",
+    "CSP",
+    "AUT"
+   ],
+   "draw_n": 96
+  },
+  {
+   "slot": 30,
+   "type": "S",
+   "issue": "community college issues",
+   "clients": 54,
+   "filings": 165,
+   "drawn_phrase": "community college issues",
+   "example_phrases": [
+    "community college issues",
+    "community colleges"
+   ],
+   "general_issue_codes": [
+    "EDU",
+    "BUD",
+    "MAN"
+   ],
+   "draw_n": 100
+  },
+  {
+   "slot": 31,
+   "type": "C",
+   "issue": "HBCU funding",
+   "clients": 13,
+   "filings": 32,
+   "drawn_phrase": "hbcu funding",
+   "example_phrases": [
+    "HBCU funding",
+    "HBCU research funding"
+   ],
+   "general_issue_codes": [
+    "EDU",
+    "BUD",
+    "HOM"
+   ],
+   "draw_n": 102,
+   "counts_kind": "x_posts"
+  },
+  {
+   "slot": 32,
+   "type": "S",
+   "issue": "data storage",
+   "clients": 3,
+   "filings": 9,
+   "drawn_phrase": "data storage",
+   "example_phrases": [
+    "data storage"
+   ],
+   "general_issue_codes": [
+    "BUD",
+    "TRD",
+    "NAT"
+   ],
+   "draw_n": 103
+  },
+  {
+   "slot": 33,
+   "type": "H",
+   "issue": "BEAD program",
+   "clients": 37,
+   "filings": 163,
+   "drawn_phrase": "broadband equity access and deployment program",
+   "example_phrases": [
+    "BEAD program",
+    "BEAD program implementation",
+    "Broadband Equity Access and Deployment Program",
+    "BEAD funding",
+    "BEAD program funding"
+   ],
+   "general_issue_codes": [
+    "TEC",
+    "COM",
+    "UTI"
+   ],
+   "draw_n": 109
+  }
+ ],
+ "reserves": [
+  {
+   "issue": "solar energy",
+   "clients": 37,
+   "filings": 106,
+   "drawn_phrase": "solar energy",
+   "example_phrases": [
+    "solar energy",
+    "solar development",
+    "solar energy policy",
+    "solar issues",
+    "solar"
+   ],
+   "general_issue_codes": [
+    "ENG",
+    "NAT",
+    "ENV"
+   ],
+   "draw_n": 110
+  },
+  {
+   "issue": "energetics",
+   "clients": 5,
+   "filings": 8,
+   "drawn_phrase": "energetics",
+   "example_phrases": [
+    "energetics"
+   ],
+   "general_issue_codes": [
+    "DEF"
+   ],
+   "draw_n": 112
+  },
+  {
+   "issue": "VA home loans",
+   "clients": 9,
+   "filings": 33,
+   "drawn_phrase": "va home loan program",
+   "example_phrases": [
+    "VA home loans",
+    "VA home loan program",
+    "VA home loan guaranty program",
+    "VA home loan program reform",
+    "VA housing loans"
+   ],
+   "general_issue_codes": [
+    "HOU",
+    "VET",
+    "CIV"
+   ],
+   "draw_n": 115
+  },
+  {
+   "issue": "water infrastructure funding",
+   "clients": 237,
+   "filings": 740,
+   "drawn_phrase": "water infrastructure",
+   "example_phrases": [
+    "water infrastructure funding",
+    "water infrastructure",
+    "water infrastructure modernization",
+    "water project funding",
+    "water infrastructure investment"
+   ],
+   "general_issue_codes": [
+    "BUD",
+    "NAT",
+    "CAW"
+   ],
+   "draw_n": 121
+  },
+  {
+   "issue": "physician service coverage",
+   "clients": 19,
+   "filings": 49,
+   "drawn_phrase": "physician service coverage",
+   "example_phrases": [
+    "physician service coverage",
+    "physician services coverage"
+   ],
+   "general_issue_codes": [
+    "HCR",
+    "INS",
+    "MMM"
+   ],
+   "draw_n": 122
+  },
+  {
+   "issue": "medical devices",
+   "clients": 42,
+   "filings": 119,
+   "drawn_phrase": "medical device industry",
+   "example_phrases": [
+    "medical devices",
+    "medical device regulation",
+    "medical device industry",
+    "medical technology",
+    "medical equipment"
+   ],
+   "general_issue_codes": [
+    "HCR",
+    "MED",
+    "BUD"
+   ],
+   "draw_n": 123
+  },
+  {
+   "issue": "TSCA reauthorization",
+   "clients": 6,
+   "filings": 32,
+   "drawn_phrase": "tsca reauthorization",
+   "example_phrases": [
+    "TSCA reauthorization"
+   ],
+   "general_issue_codes": [
+    "CHM",
+    "ENV",
+    "ENG"
+   ],
+   "draw_n": 125
+  },
+  {
+   "issue": "agricultural environmental regulation",
+   "clients": 3,
+   "filings": 7,
+   "drawn_phrase": "environmental regulation of farms",
+   "example_phrases": [
+    "agricultural environmental regulation",
+    "agricultural regulation",
+    "environmental regulation of farms"
+   ],
+   "general_issue_codes": [
+    "AGR",
+    "FOO",
+    "TAX"
+   ],
+   "draw_n": 126
+  },
+  {
+   "issue": "veterans mental health services",
+   "clients": 3,
+   "filings": 10,
+   "drawn_phrase": "veterans mental health services",
+   "example_phrases": [
+    "veterans mental health services",
+    "military and veteran mental health services"
+   ],
+   "general_issue_codes": [
+    "VET",
+    "DEF"
+   ],
+   "draw_n": 131
+  },
+  {
+   "issue": "defense modernization",
+   "clients": 13,
+   "filings": 21,
+   "drawn_phrase": "acquisition process modernization",
+   "example_phrases": [
+    "defense modernization",
+    "DOD acquisition modernization",
+    "acquisition process modernization",
+    "defense acquisition modernization"
+   ],
+   "general_issue_codes": [
+    "DEF",
+    "BUD",
+    "CPI"
+   ],
+   "draw_n": 137
+  },
+  {
+   "issue": "student aid",
+   "clients": 43,
+   "filings": 241,
+   "drawn_phrase": "federal student aid policies",
+   "example_phrases": [
+    "student aid",
+    "federal student aid",
+    "student financial aid",
+    "student aid funding",
+    "student financial aid funding"
+   ],
+   "general_issue_codes": [
+    "EDU",
+    "BUD",
+    "TAX"
+   ],
+   "draw_n": 140
+  },
+  {
+   "issue": "third party litigation financing",
+   "clients": 48,
+   "filings": 199,
+   "drawn_phrase": "third party litigation funding",
+   "example_phrases": [
+    "third party litigation financing",
+    "third party litigation funding",
+    "third-party litigation funding",
+    "litigation funding regulation",
+    "litigation finance"
+   ],
+   "general_issue_codes": [
+    "TOR",
+    "TAX",
+    "LAW"
+   ],
+   "draw_n": 146
+  }
+ ],
+ "member_seed": 2381811720331020125,
+ "log": [
+  {
+   "n": 1,
+   "tid": 53329,
+   "lines": 1,
+   "phrase": "surface transportation reauthorization",
+   "issue": "surface transportation reauthorization",
+   "clients": 418,
+   "result": "broad"
+  },
+  {
+   "n": 2,
+   "tid": 4613,
+   "lines": 132,
+   "phrase": "community project funding",
+   "issue": "community project funding",
+   "clients": 353,
+   "result": "broad"
+  },
+  {
+   "n": 3,
+   "tid": 14469,
+   "lines": 3,
+   "phrase": "reit healthcare restrictions",
+   "result": "under3"
+  },
+  {
+   "n": 4,
+   "tid": 13191,
+   "lines": 3,
+   "phrase": "farm bill",
+   "issue": "farm bill",
+   "clients": 440,
+   "result": "broad"
+  },
+  {
+   "n": 5,
+   "tid": 51171,
+   "lines": 1,
+   "phrase": "polio eradication",
+   "result": "under3"
+  },
+  {
+   "n": 6,
+   "tid": 1018,
+   "lines": 2,
+   "phrase": "telehealth access",
+   "issue": "telehealth",
+   "clients": 180,
+   "result": "tuned"
+  },
+  {
+   "n": 7,
+   "tid": 50506,
+   "lines": 5,
+   "phrase": "pfas regulation",
+   "issue": "PFAS regulation",
+   "clients": 99,
+   "result": "tuned"
+  },
+  {
+   "n": 8,
+   "tid": 63010,
+   "lines": 1,
+   "phrase": "national animal health laboratory network",
+   "result": "under3"
+  },
+  {
+   "n": 9,
+   "tid": 42418,
+   "lines": 6,
+   "phrase": "workforce innovation and opportunity act",
+   "issue": "WIOA reauthorization",
+   "clients": 71,
+   "result": "tuned"
+  },
+  {
+   "n": 10,
+   "tid": 61241,
+   "lines": 2,
+   "phrase": "ndaa",
+   "issue": "NDAA",
+   "clients": 1555,
+   "result": "broad"
+  },
+  {
+   "n": 11,
+   "tid": 40505,
+   "lines": 9,
+   "phrase": "transportation policy",
+   "issue": "transportation",
+   "clients": 144,
+   "result": "broad"
+  },
+  {
+   "n": 12,
+   "tid": 48619,
+   "lines": 1,
+   "phrase": "read act",
+   "issue": "READ Act",
+   "clients": 4,
+   "result": "accepted"
+  },
+  {
+   "n": 13,
+   "tid": 5064,
+   "lines": 3,
+   "phrase": "transportation policy",
+   "issue": "transportation",
+   "clients": 144,
+   "result": "broad"
+  },
+  {
+   "n": 14,
+   "tid": 62308,
+   "lines": 3,
+   "phrase": "site neutral payment",
+   "issue": "site-neutral payments",
+   "clients": 64,
+   "result": "tuned"
+  },
+  {
+   "n": 15,
+   "tid": 28142,
+   "lines": 2,
+   "phrase": "rare disease treatment innovation",
+   "issue": "rare disease innovation",
+   "clients": 5,
+   "result": "accepted"
+  },
+  {
+   "n": 16,
+   "tid": 4285,
+   "lines": 2,
+   "phrase": "professional employer organizations",
+   "issue": "professional employer organizations",
+   "clients": 9,
+   "result": "accepted"
+  },
+  {
+   "n": 17,
+   "tid": 56162,
+   "lines": 6,
+   "phrase": "modular housing",
+   "issue": "modular housing",
+   "clients": 4,
+   "result": "accepted"
+  },
+  {
+   "n": 18,
+   "tid": 10827,
+   "lines": 3,
+   "phrase": "hemp farming",
+   "issue": "hemp cultivation",
+   "clients": 6,
+   "result": "accepted"
+  },
+  {
+   "n": 19,
+   "tid": 3493,
+   "lines": 12,
+   "phrase": "aerospace",
+   "issue": "aerospace industry",
+   "clients": 32,
+   "result": "broad"
+  },
+  {
+   "n": 20,
+   "tid": 55754,
+   "lines": 2,
+   "phrase": "safe streets for all grant",
+   "issue": "Safe Streets for All Grant Program",
+   "clients": 54,
+   "result": "accepted"
+  },
+  {
+   "n": 21,
+   "tid": 5992,
+   "lines": 3,
+   "phrase": "cancer research",
+   "issue": "cancer research",
+   "clients": 26,
+   "result": "accepted"
+  },
+  {
+   "n": 22,
+   "tid": 13750,
+   "lines": 3,
+   "phrase": "indian policies",
+   "issue": "Indian law and policy",
+   "clients": 3,
+   "result": "accepted"
+  },
+  {
+   "n": 23,
+   "tid": 2436,
+   "lines": 2,
+   "phrase": "data security",
+   "issue": "data security",
+   "clients": 96,
+   "result": "accepted"
+  },
+  {
+   "n": 24,
+   "tid": 14089,
+   "lines": 2,
+   "phrase": "labor-hhs-education appropriations",
+   "issue": "Labor-HHS-Education appropriations",
+   "clients": 397,
+   "result": "broad"
+  },
+  {
+   "n": 25,
+   "tid": 32961,
+   "lines": 2,
+   "phrase": "biometric exit",
+   "issue": "biometric exit",
+   "clients": 3,
+   "result": "accepted"
+  },
+  {
+   "n": 26,
+   "tid": 46629,
+   "lines": 3,
+   "phrase": "spirits industry taxation",
+   "result": "under3"
+  },
+  {
+   "n": 27,
+   "tid": 19732,
+   "lines": 3,
+   "phrase": "tax reform",
+   "issue": "tax reform",
+   "clients": 334,
+   "result": "broad"
+  },
+  {
+   "n": 28,
+   "tid": 4367,
+   "lines": 8,
+   "phrase": "appropriations",
+   "issue": "appropriations",
+   "clients": 733,
+   "result": "broad"
+  },
+  {
+   "n": 29,
+   "tid": 30269,
+   "lines": 3,
+   "phrase": "403(b) retirement plans",
+   "issue": "403(b) retirement plans",
+   "clients": 4,
+   "result": "accepted"
+  },
+  {
+   "n": 30,
+   "tid": 60907,
+   "lines": 1,
+   "phrase": "sexual risk avoidance education grant notification",
+   "result": "under3"
+  },
+  {
+   "n": 31,
+   "tid": 11441,
+   "lines": 1,
+   "phrase": "surface transportation reauthorization",
+   "issue": "surface transportation reauthorization",
+   "clients": 418,
+   "result": "broad"
+  },
+  {
+   "n": 32,
+   "tid": 2080,
+   "lines": 3,
+   "phrase": "gsp reauthorization",
+   "result": "under3"
+  },
+  {
+   "n": 33,
+   "tid": 42679,
+   "lines": 3,
+   "phrase": "medicare ambulance reimbursement",
+   "issue": "Medicare ambulance reimbursement",
+   "clients": 7,
+   "result": "accepted"
+  },
+  {
+   "n": 34,
+   "tid": 37359,
+   "lines": 7,
+   "phrase": "ndaa",
+   "issue": "NDAA",
+   "clients": 1555,
+   "result": "broad"
+  },
+  {
+   "n": 35,
+   "tid": 45281,
+   "lines": 2,
+   "phrase": "medicare prior authorization reform",
+   "issue": "Medicare prior authorization reform",
+   "clients": 14,
+   "result": "accepted"
+  },
+  {
+   "n": 36,
+   "tid": 27982,
+   "lines": 3,
+   "phrase": "canada trade policy",
+   "issue": "U.S.-Canada trade",
+   "clients": 22,
+   "result": "broad"
+  },
+  {
+   "n": 37,
+   "tid": 17018,
+   "lines": 14,
+   "phrase": "federal appropriations",
+   "issue": "appropriations",
+   "clients": 733,
+   "result": "broad"
+  },
+  {
+   "n": 38,
+   "tid": 34973,
+   "lines": 2,
+   "result": "no_issue"
+  },
+  {
+   "n": 39,
+   "tid": 56647,
+   "lines": 6,
+   "phrase": "financial regulation",
+   "issue": "financial regulation",
+   "clients": 40,
+   "result": "broad"
+  },
+  {
+   "n": 40,
+   "tid": 55765,
+   "lines": 4,
+   "phrase": "universal service fund funding",
+   "result": "under3"
+  },
+  {
+   "n": 41,
+   "tid": 31621,
+   "lines": 1,
+   "phrase": "international commerce",
+   "issue": "trade policy",
+   "clients": 661,
+   "result": "broad"
+  },
+  {
+   "n": 42,
+   "tid": 17810,
+   "lines": 128,
+   "phrase": "defense appropriations",
+   "issue": "defense appropriations",
+   "clients": 1485,
+   "result": "broad"
+  },
+  {
+   "n": 43,
+   "tid": 30698,
+   "lines": 1,
+   "phrase": "privacy",
+   "issue": "data privacy",
+   "clients": 391,
+   "result": "tuned"
+  },
+  {
+   "n": 44,
+   "tid": 8493,
+   "lines": 2,
+   "phrase": "ndaa",
+   "issue": "NDAA",
+   "clients": 1555,
+   "result": "broad"
+  },
+  {
+   "n": 45,
+   "tid": 22729,
+   "lines": 1,
+   "phrase": "able match act",
+   "result": "under3"
+  },
+  {
+   "n": 46,
+   "tid": 34901,
+   "lines": 3,
+   "phrase": "horse racing",
+   "issue": "horse racing",
+   "clients": 3,
+   "result": "accepted"
+  },
+  {
+   "n": 47,
+   "tid": 27895,
+   "lines": 3,
+   "phrase": "indian gaming",
+   "issue": "tribal gaming",
+   "clients": 45,
+   "result": "accepted"
+  },
+  {
+   "n": 48,
+   "tid": 29181,
+   "lines": 3,
+   "phrase": "insurance capital standards",
+   "issue": "insurance capital standards",
+   "clients": 5,
+   "result": "accepted"
+  },
+  {
+   "n": 49,
+   "tid": 39521,
+   "lines": 9,
+   "phrase": "one big beautiful bill act",
+   "issue": "One Big Beautiful Bill Act implementation",
+   "clients": 160,
+   "result": "broad"
+  },
+  {
+   "n": 50,
+   "tid": 21417,
+   "lines": 1,
+   "phrase": "medicaid work requirements",
+   "issue": "Medicaid work requirements",
+   "clients": 19,
+   "result": "accepted"
+  },
+  {
+   "n": 51,
+   "tid": 17368,
+   "lines": 4,
+   "phrase": "port security",
+   "issue": "port security",
+   "clients": 10,
+   "result": "accepted"
+  },
+  {
+   "n": 52,
+   "tid": 36891,
+   "lines": 3,
+   "phrase": "pharmaceutical development",
+   "issue": "drug development",
+   "clients": 26,
+   "result": "broad"
+  },
+  {
+   "n": 53,
+   "tid": 42330,
+   "lines": 3,
+   "phrase": "labor-hhs appropriations",
+   "issue": "Labor-HHS appropriations",
+   "clients": 250,
+   "result": "broad"
+  },
+  {
+   "n": 54,
+   "tid": 51360,
+   "lines": 1,
+   "phrase": "intellectual property",
+   "issue": "intellectual property",
+   "clients": 121,
+   "result": "broad"
+  },
+  {
+   "n": 55,
+   "tid": 48483,
+   "lines": 3,
+   "phrase": "usda conservation funding",
+   "result": "under3"
+  },
+  {
+   "n": 56,
+   "tid": 44632,
+   "lines": 1,
+   "phrase": "housing affordability",
+   "issue": "affordable housing",
+   "clients": 201,
+   "result": "broad"
+  },
+  {
+   "n": 57,
+   "tid": 57340,
+   "lines": 5,
+   "phrase": "logistics",
+   "issue": "logistics",
+   "clients": 18,
+   "result": "accepted"
+  },
+  {
+   "n": 58,
+   "tid": 4045,
+   "lines": 3,
+   "phrase": "alzheimer's care models",
+   "result": "under3"
+  },
+  {
+   "n": 59,
+   "tid": 40505,
+   "lines": 9,
+   "phrase": "transportation policy",
+   "issue": "transportation",
+   "clients": 144,
+   "result": "broad"
+  },
+  {
+   "n": 60,
+   "tid": 46471,
+   "lines": 3,
+   "phrase": "county appropriations projects",
+   "result": "under3"
+  },
+  {
+   "n": 61,
+   "tid": 32992,
+   "lines": 3,
+   "phrase": "electricity transmission",
+   "issue": "energy transmission",
+   "clients": 73,
+   "result": "tuned"
+  },
+  {
+   "n": 62,
+   "tid": 8160,
+   "lines": 3,
+   "phrase": "artificial intelligence",
+   "issue": "artificial intelligence policy",
+   "clients": 636,
+   "result": "broad"
+  },
+  {
+   "n": 63,
+   "tid": 14317,
+   "lines": 6,
+   "phrase": "fema reform",
+   "issue": "FEMA reform",
+   "clients": 52,
+   "result": "broad"
+  },
+  {
+   "n": 64,
+   "tid": 14192,
+   "lines": 4,
+   "phrase": "surface transportation reauthorization",
+   "issue": "surface transportation reauthorization",
+   "clients": 418,
+   "result": "broad"
+  },
+  {
+   "n": 65,
+   "tid": 35303,
+   "lines": 1,
+   "phrase": "stealth bot prohibition",
+   "issue": "stealth bot prohibition",
+   "clients": 3,
+   "result": "accepted"
+  },
+  {
+   "n": 66,
+   "tid": 26822,
+   "lines": 3,
+   "phrase": "hydropower",
+   "issue": "hydropower",
+   "clients": 28,
+   "result": "accepted"
+  },
+  {
+   "n": 67,
+   "tid": 37687,
+   "lines": 4,
+   "phrase": "right to repair",
+   "issue": "right to repair",
+   "clients": 50,
+   "result": "tuned"
+  },
+  {
+   "n": 68,
+   "tid": 31096,
+   "lines": 3,
+   "phrase": "bauxite mining in guinea",
+   "result": "under3"
+  },
+  {
+   "n": 69,
+   "tid": 17975,
+   "lines": 2,
+   "phrase": "ndaa",
+   "issue": "NDAA",
+   "clients": 1555,
+   "result": "broad"
+  },
+  {
+   "n": 70,
+   "tid": 37087,
+   "lines": 6,
+   "phrase": "prescription drug pricing",
+   "issue": "drug pricing",
+   "clients": 247,
+   "result": "broad"
+  },
+  {
+   "n": 71,
+   "tid": 28610,
+   "lines": 1,
+   "phrase": "orphan drugs",
+   "issue": "orphan drugs",
+   "clients": 37,
+   "result": "accepted"
+  },
+  {
+   "n": 72,
+   "tid": 47708,
+   "lines": 3,
+   "phrase": "higher education policy",
+   "issue": "higher education",
+   "clients": 224,
+   "result": "broad"
+  },
+  {
+   "n": 73,
+   "tid": 24912,
+   "lines": 1,
+   "phrase": "high speed rail",
+   "issue": "high speed rail",
+   "clients": 5,
+   "result": "accepted"
+  },
+  {
+   "n": 74,
+   "tid": 18265,
+   "lines": 1,
+   "phrase": "medicare advantage",
+   "issue": "Medicare Advantage",
+   "clients": 108,
+   "result": "tuned"
+  },
+  {
+   "n": 75,
+   "tid": 50362,
+   "lines": 1,
+   "phrase": "permitting reform",
+   "issue": "permitting reform",
+   "clients": 402,
+   "result": "tuned"
+  },
+  {
+   "n": 76,
+   "tid": 16505,
+   "lines": 1,
+   "phrase": "federal workforce issues",
+   "issue": "federal workforce policy",
+   "clients": 5,
+   "result": "accepted"
+  },
+  {
+   "n": 77,
+   "tid": 5532,
+   "lines": 12,
+   "phrase": "advanced recognition technology",
+   "result": "under3"
+  },
+  {
+   "n": 78,
+   "tid": 54143,
+   "lines": 3,
+   "phrase": "residential mortgages",
+   "result": "under3"
+  },
+  {
+   "n": 79,
+   "tid": 32645,
+   "lines": 3,
+   "phrase": "spectrum",
+   "issue": "spectrum policy",
+   "clients": 130,
+   "result": "tuned"
+  },
+  {
+   "n": 80,
+   "tid": 35452,
+   "lines": 4,
+   "phrase": "semiconductor industry",
+   "issue": "semiconductors",
+   "clients": 64,
+   "result": "accepted"
+  },
+  {
+   "n": 81,
+   "tid": 47917,
+   "lines": 3,
+   "phrase": "mortgage data",
+   "result": "under3"
+  },
+  {
+   "n": 82,
+   "tid": 4910,
+   "lines": 6,
+   "phrase": "tariffs and trade policy",
+   "issue": "trade policy",
+   "clients": 661,
+   "result": "broad"
+  },
+  {
+   "n": 83,
+   "tid": 57976,
+   "lines": 1,
+   "phrase": "water recycling and reuse",
+   "issue": "water recycling",
+   "clients": 33,
+   "result": "accepted"
+  },
+  {
+   "n": 84,
+   "tid": 1079,
+   "lines": 1,
+   "phrase": "agriculture disputes resolution",
+   "result": "under3"
+  },
+  {
+   "n": 85,
+   "tid": 54432,
+   "lines": 3,
+   "phrase": "rural water",
+   "issue": "rural water programs",
+   "clients": 4,
+   "result": "accepted"
+  },
+  {
+   "n": 86,
+   "tid": 31190,
+   "lines": 4,
+   "phrase": "digital assets",
+   "issue": "digital assets",
+   "clients": 179,
+   "result": "tuned"
+  },
+  {
+   "n": 87,
+   "tid": 28567,
+   "lines": 2,
+   "phrase": "generic medicine intellectual property",
+   "result": "under3"
+  },
+  {
+   "n": 88,
+   "tid": 61246,
+   "lines": 3,
+   "phrase": "airline mechanic training",
+   "result": "under3"
+  },
+  {
+   "n": 89,
+   "tid": 10703,
+   "lines": 3,
+   "phrase": "aerospace investment",
+   "result": "under3"
+  },
+  {
+   "n": 90,
+   "tid": 53525,
+   "lines": 4,
+   "phrase": "hyperloop technology",
+   "result": "under3"
+  },
+  {
+   "n": 91,
+   "tid": 40414,
+   "lines": 39,
+   "phrase": "trade policy",
+   "issue": "trade policy",
+   "clients": 661,
+   "result": "broad"
+  },
+  {
+   "n": 92,
+   "tid": 48798,
+   "lines": 1,
+   "phrase": "public transit funding",
+   "issue": "transit funding",
+   "clients": 79,
+   "result": "tuned"
+  },
+  {
+   "n": 93,
+   "tid": 10879,
+   "lines": 2,
+   "phrase": "payroll tax compliance",
+   "result": "under3"
+  },
+  {
+   "n": 94,
+   "tid": 34949,
+   "lines": 1,
+   "phrase": "military housing",
+   "issue": "military housing",
+   "clients": 16,
+   "result": "accepted"
+  },
+  {
+   "n": 95,
+   "tid": 37017,
+   "lines": 6,
+   "phrase": "ndaa",
+   "issue": "NDAA",
+   "clients": 1555,
+   "result": "broad"
+  },
+  {
+   "n": 96,
+   "tid": 24209,
+   "lines": 2,
+   "phrase": "autonomous vehicle safety",
+   "issue": "autonomous vehicle safety",
+   "clients": 5,
+   "result": "accepted"
+  },
+  {
+   "n": 97,
+   "tid": 26524,
+   "lines": 3,
+   "phrase": "port security",
+   "issue": "port security",
+   "clients": 10,
+   "result": "repeat"
+  },
+  {
+   "n": 98,
+   "tid": 28841,
+   "lines": 6,
+   "phrase": "online discrimination",
+   "result": "under3"
+  },
+  {
+   "n": 99,
+   "tid": 19350,
+   "lines": 6,
+   "phrase": "spectrum policy",
+   "issue": "spectrum policy",
+   "clients": 130,
+   "result": "tuned"
+  },
+  {
+   "n": 100,
+   "tid": 6941,
+   "lines": 216,
+   "phrase": "community college issues",
+   "issue": "community college issues",
+   "clients": 54,
+   "result": "accepted"
+  },
+  {
+   "n": 101,
+   "tid": 33406,
+   "lines": 9,
+   "phrase": "farm bill",
+   "issue": "farm bill",
+   "clients": 440,
+   "result": "broad"
+  },
+  {
+   "n": 102,
+   "tid": 5887,
+   "lines": 3,
+   "phrase": "hbcu funding",
+   "issue": "HBCU funding",
+   "clients": 13,
+   "result": "accepted"
+  },
+  {
+   "n": 103,
+   "tid": 32358,
+   "lines": 9,
+   "phrase": "data storage",
+   "issue": "data storage",
+   "clients": 3,
+   "result": "accepted"
+  },
+  {
+   "n": 104,
+   "tid": 63249,
+   "lines": 2,
+   "phrase": "commercial spaceport project",
+   "result": "under3"
+  },
+  {
+   "n": 105,
+   "tid": 52216,
+   "lines": 9,
+   "result": "no_issue"
+  },
+  {
+   "n": 106,
+   "tid": 38781,
+   "lines": 3,
+   "phrase": "military housing",
+   "issue": "military housing",
+   "clients": 16,
+   "result": "repeat"
+  },
+  {
+   "n": 107,
+   "tid": 42085,
+   "lines": 3,
+   "phrase": "government data efficiency",
+   "result": "under3"
+  },
+  {
+   "n": 108,
+   "tid": 7416,
+   "lines": 3,
+   "phrase": "maritime transport data collections",
+   "result": "under3"
+  },
+  {
+   "n": 109,
+   "tid": 2619,
+   "lines": 6,
+   "phrase": "broadband equity access and deployment program",
+   "issue": "BEAD program",
+   "clients": 37,
+   "result": "accepted"
+  },
+  {
+   "n": 110,
+   "tid": 50400,
+   "lines": 1,
+   "phrase": "solar energy",
+   "issue": "solar energy",
+   "clients": 37,
+   "result": "accepted"
+  },
+  {
+   "n": 111,
+   "tid": 18456,
+   "lines": 2,
+   "phrase": "gaming",
+   "issue": "gaming regulation",
+   "clients": 37,
+   "result": "broad"
+  },
+  {
+   "n": 112,
+   "tid": 41362,
+   "lines": 1,
+   "phrase": "energetics",
+   "issue": "energetics",
+   "clients": 5,
+   "result": "accepted"
+  },
+  {
+   "n": 113,
+   "tid": 40145,
+   "lines": 3,
+   "phrase": "thud appropriations",
+   "issue": "THUD appropriations",
+   "clients": 534,
+   "result": "broad"
+  },
+  {
+   "n": 114,
+   "tid": 13066,
+   "lines": 82,
+   "phrase": "farm bill",
+   "issue": "farm bill",
+   "clients": 440,
+   "result": "broad"
+  },
+  {
+   "n": 115,
+   "tid": 25922,
+   "lines": 1,
+   "phrase": "va home loan program",
+   "issue": "VA home loans",
+   "clients": 9,
+   "result": "accepted"
+  },
+  {
+   "n": 116,
+   "tid": 48759,
+   "lines": 1,
+   "phrase": "nuclear workforce training",
+   "result": "under3"
+  },
+  {
+   "n": 117,
+   "tid": 23848,
+   "lines": 1,
+   "phrase": "peer reviewed medical research program funding",
+   "result": "under3"
+  },
+  {
+   "n": 118,
+   "tid": 7784,
+   "lines": 2,
+   "phrase": "credit card competition",
+   "issue": "credit card competition",
+   "clients": 66,
+   "result": "tuned"
+  },
+  {
+   "n": 119,
+   "tid": 7310,
+   "lines": 1,
+   "phrase": "workforce development funding",
+   "issue": "workforce development",
+   "clients": 229,
+   "result": "broad"
+  },
+  {
+   "n": 120,
+   "tid": 51889,
+   "lines": 6,
+   "phrase": "disability insurance",
+   "result": "under3"
+  },
+  {
+   "n": 121,
+   "tid": 11049,
+   "lines": 3,
+   "phrase": "water infrastructure",
+   "issue": "water infrastructure funding",
+   "clients": 237,
+   "result": "accepted"
+  },
+  {
+   "n": 122,
+   "tid": 48883,
+   "lines": 74,
+   "phrase": "physician service coverage",
+   "issue": "physician service coverage",
+   "clients": 19,
+   "result": "accepted"
+  },
+  {
+   "n": 123,
+   "tid": 52208,
+   "lines": 3,
+   "phrase": "medical device industry",
+   "issue": "medical devices",
+   "clients": 42,
+   "result": "accepted"
+  },
+  {
+   "n": 124,
+   "tid": 40886,
+   "lines": 1,
+   "phrase": "drug pricing",
+   "issue": "drug pricing",
+   "clients": 247,
+   "result": "broad"
+  },
+  {
+   "n": 125,
+   "tid": 12394,
+   "lines": 1,
+   "phrase": "tsca reauthorization",
+   "issue": "TSCA reauthorization",
+   "clients": 6,
+   "result": "accepted"
+  },
+  {
+   "n": 126,
+   "tid": 45985,
+   "lines": 3,
+   "phrase": "environmental regulation of farms",
+   "issue": "agricultural environmental regulation",
+   "clients": 3,
+   "result": "accepted"
+  },
+  {
+   "n": 127,
+   "tid": 24078,
+   "lines": 3,
+   "phrase": "farm transitions",
+   "result": "under3"
+  },
+  {
+   "n": 128,
+   "tid": 42674,
+   "lines": 9,
+   "phrase": "digital asset trading",
+   "result": "under3"
+  },
+  {
+   "n": 129,
+   "tid": 15686,
+   "lines": 1,
+   "phrase": "vaccine banks",
+   "result": "under3"
+  },
+  {
+   "n": 130,
+   "tid": 37767,
+   "lines": 1,
+   "phrase": "interior appropriations",
+   "issue": "Interior appropriations",
+   "clients": 421,
+   "result": "broad"
+  },
+  {
+   "n": 131,
+   "tid": 25184,
+   "lines": 3,
+   "phrase": "veterans mental health services",
+   "issue": "veterans mental health services",
+   "clients": 3,
+   "result": "accepted"
+  },
+  {
+   "n": 132,
+   "tid": 38170,
+   "lines": 3,
+   "phrase": "broadband",
+   "issue": "broadband deployment",
+   "clients": 117,
+   "result": "tuned"
+  },
+  {
+   "n": 133,
+   "tid": 27049,
+   "lines": 12,
+   "phrase": "pharmaceutical supply chains",
+   "issue": "pharmaceutical supply chain",
+   "clients": 55,
+   "result": "tuned"
+  },
+  {
+   "n": 134,
+   "tid": 15223,
+   "lines": 6,
+   "phrase": "battery safety research funding",
+   "result": "under3"
+  },
+  {
+   "n": 135,
+   "tid": 24657,
+   "lines": 2,
+   "phrase": "maritime industry",
+   "issue": "maritime industry",
+   "clients": 11,
+   "result": "broad"
+  },
+  {
+   "n": 136,
+   "tid": 25686,
+   "lines": 3,
+   "phrase": "homeland security for veterans",
+   "result": "under3"
+  },
+  {
+   "n": 137,
+   "tid": 36251,
+   "lines": 2,
+   "phrase": "acquisition process modernization",
+   "issue": "defense modernization",
+   "clients": 13,
+   "result": "accepted"
+  },
+  {
+   "n": 138,
+   "tid": 60057,
+   "lines": 36,
+   "phrase": "tax reform",
+   "issue": "tax reform",
+   "clients": 334,
+   "result": "broad"
+  },
+  {
+   "n": 139,
+   "tid": 59623,
+   "lines": 40,
+   "phrase": "tariff policy",
+   "issue": "tariffs",
+   "clients": 535,
+   "result": "broad"
+  },
+  {
+   "n": 140,
+   "tid": 31402,
+   "lines": 2,
+   "phrase": "federal student aid policies",
+   "issue": "student aid",
+   "clients": 43,
+   "result": "accepted"
+  },
+  {
+   "n": 141,
+   "tid": 8345,
+   "lines": 8,
+   "phrase": "defense appropriations",
+   "issue": "defense appropriations",
+   "clients": 1485,
+   "result": "broad"
+  },
+  {
+   "n": 142,
+   "tid": 25403,
+   "lines": 3,
+   "phrase": "heavy duty nox standards",
+   "result": "under3"
+  },
+  {
+   "n": 143,
+   "tid": 44401,
+   "lines": 1,
+   "phrase": "seafood harvest techniques",
+   "result": "under3"
+  },
+  {
+   "n": 144,
+   "tid": 47803,
+   "lines": 6,
+   "phrase": "health issues",
+   "issue": "health policy",
+   "clients": 37,
+   "result": "broad"
+  },
+  {
+   "n": 145,
+   "tid": 32379,
+   "lines": 10,
+   "phrase": "digital asset regulation",
+   "issue": "digital assets",
+   "clients": 179,
+   "result": "tuned"
+  },
+  {
+   "n": 146,
+   "tid": 60749,
+   "lines": 3,
+   "phrase": "third party litigation funding",
+   "issue": "third party litigation financing",
+   "clients": 48,
+   "result": "accepted"
+  }
+ ]
+}
