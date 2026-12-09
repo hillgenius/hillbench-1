@@ -19,23 +19,24 @@ Score out of 100, averaged over 27 scored questions. Asked November 25, 2026.
 
 | Tool | Model | Score |
 |---|---|---|
+| Research Desk | HillGenius | 76 |
 | ChatGPT | GPT-6.2 | 47 |
 | Claude | Opus 5.5 | 40 |
 | Gemini | Neon | 31 |
 
 By question type:
 
-| Type | Questions | ChatGPT | Claude | Gemini |
-|---|---|---|---|---|
-| Bills | 5 | 54 | 31 | 19 |
-| Hearings | 5 | 49 | 35 | 40 |
-| Overview | 6 | 44 | 32 | 23 |
-| Who's working on it | 4 | 45 | 43 | 32 |
-| Meeting prep | 4 | 60 | 69 | 40 |
-| Counts | 3 | 25 | 42 | 42 |
+| Type | Questions | Research Desk | ChatGPT | Claude | Gemini |
+|---|---|---|---|---|---|
+| Bills | 5 | 84 | 54 | 31 | 19 |
+| Hearings | 5 | 73 | 49 | 35 | 40 |
+| Overview | 6 | 76 | 44 | 32 | 23 |
+| Who's working on it | 4 | 73 | 45 | 43 | 32 |
+| Meeting prep | 4 | 83 | 60 | 69 | 40 |
+| Counts | 3 | 58 | 25 | 42 | 42 |
 
-HillGenius also ran its own product, Research Desk, through the same questions. Its results
-are not in this repository yet.
+Research Desk is HillGenius's own research tool. It was asked the same questions on the same
+day and graded blind alongside the other three, and its results are in every file here.
 
 ## Check the scores
 
@@ -67,7 +68,7 @@ Every file here is listed in [SHA256SUMS](SHA256SUMS): `shasum -a 256 -c SHA256S
 |---|---|
 | [questions.csv](questions.csv) | All 33 questions: id, type, issue, wording, and whether it is scored. Six ask for suggestions (who might cosponsor, which offices to meet) and are not scored. |
 | [questions.json](questions.json) | The same questions as locked before any tool was asked. |
-| [facts.csv](facts.csv) | 699 confirmed facts across the 27 scored questions. For each: the question, the kind of record, the fact, whether each of two markers called it important, its weight, and whether ChatGPT, Claude and Gemini found it (1 or 0). 153 facts are important (both markers agreed). |
+| [facts.csv](facts.csv) | 699 confirmed facts across the 27 scored questions. For each: the question, the kind of record, the fact, whether each of two markers called it important, its weight, and whether Research Desk, ChatGPT, Claude and Gemini found it (1 or 0). 153 facts are important (both markers agreed). |
 | [count_questions.csv](count_questions.csv) | For the three count questions: each grader's call on whether each tool named the right leaders. |
 | [per_question.csv](per_question.csv) | One row per scored question with each tool's score. |
 | [summary.json](summary.json) | The headline, by-type and per-question scores. |

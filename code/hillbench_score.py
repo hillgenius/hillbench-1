@@ -9,7 +9,7 @@ Headline: the plain mean of the per-question scores.
 """
 import collections, csv, json, os, statistics as S
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-T = ['chatgpt', 'claude', 'gemini']
+T = ['research_desk', 'chatgpt', 'claude', 'gemini']
 rd = lambda name: list(csv.DictReader(open(os.path.join(R, name), newline='')))
 qs = {q['id']: q for q in rd('questions.csv')}
 byq = collections.defaultdict(list)
